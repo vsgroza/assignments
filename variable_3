@@ -1,0 +1,9 @@
+fuel_price = float(input("Enter fuel price per liter ($): "))
+consumption_per_100km = float(input("Enter fuel consumption per 100 km (L): "))
+trip_distance = float(input("Enter distance to destination (km): "))
+
+fuel_needed = (trip_distance / 100) * consumption_per_100km
+total_cost = fuel_needed * fuel_price
+
+print(f"\nFuel needed: {fuel_needed:.2f} L")
+print(f"Total trip cost: ${total_cost:.2f}")
