@@ -1,0 +1,6 @@
+price_apple = float(input("Enter apple price: "))
+order_quantity = int(input("Enter quantity: "))
+
+count = price_apple * order_quantity
+
+print("Your bill:", count)
