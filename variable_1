@@ -1,1 +1,10 @@
+import math
 
+side_A = float(input("Enter side A: "))
+side_B = float(input("Enter side B: "))
+side_C = float(input("Enter side C: "))
+
+p = (side_A + side_B + side_C) / 2
+area = math.sqrt(p * (p - side_A) * (p - side_B) * (p - side_C))
+
+print("Площадь треугольника:", area)
